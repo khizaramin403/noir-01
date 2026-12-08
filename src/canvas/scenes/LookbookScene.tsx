@@ -182,8 +182,8 @@ export function LookbookScene() {
 
   return (
     <>
-      <color attach="background" args={['#0a0a0b']} />
-      <Glow color="#ffb454" intensity={0.12} position={[0, 0, -6]} scale={18} />
+      <color attach="background" args={['#07090d']} />
+      <Glow color="#9ec5ff" intensity={0.12} position={[0, 0, -6]} scale={18} />
       {LOOK_IDS.map((id, i) => (
         <Card key={id} id={id} index={i} count={LOOK_IDS.length} />
       ))}

@@ -54,9 +54,9 @@ export function ShopScene() {
 
   return (
     <>
-      <color attach="background" args={['#0d0d0f']} />
-      <fog attach="fog" args={['#0d0d0f', 10, 24]} />
-      <Glow color="#ffb454" intensity={0.16} position={[0, 0.4, -6]} scale={15} />
+      <color attach="background" args={['#090c12']} />
+      <fog attach="fog" args={['#090c12', 10, 24]} />
+      <Glow color="#9ec5ff" intensity={0.16} position={[0, 0.4, -6]} scale={15} />
       <group ref={pop}>
         <group ref={turn}>
           <Suspense fallback={null}>
@@ -67,7 +67,7 @@ export function ShopScene() {
       <ContactShadows position-y={FLOOR_Y} opacity={0.75} scale={7} blur={2.4} far={2.5} resolution={512} />
       <mesh rotation-x={-Math.PI / 2} position-y={FLOOR_Y - 0.002}>
         <circleGeometry args={[9, 64]} />
-        <meshStandardMaterial color="#0d0d0f" roughness={0.9} transparent alphaMap={radialAlpha()} depthWrite={false} />
+        <meshStandardMaterial color="#090c12" roughness={0.9} transparent alphaMap={radialAlpha()} depthWrite={false} />
       </mesh>
     </>
   )

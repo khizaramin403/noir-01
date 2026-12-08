@@ -68,8 +68,8 @@ export function StoryScene() {
 
   return (
     <>
-      <color attach="background" args={['#070708']} />
-      <Glow color="#ff9a3c" intensity={0.2} position={[0, 0, -5]} scale={14} />
+      <color attach="background" args={['#06080c']} />
+      <Glow color="#6cb4ff" intensity={0.2} position={[0, 0, -5]} scale={14} />
       <SonaOne ref={product} config={config} clippingPlanes={clip} internals shadows={false} />
       <group position-z={-0.6}>
         <AudioRing count={tier === 'high' ? 22000 : tier === 'mid' ? 12000 : 6000} driver={driver} />

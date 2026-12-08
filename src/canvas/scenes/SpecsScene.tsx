@@ -15,7 +15,7 @@ const WIDTH = 2.294 // front view, cap to cap
 const DEPTH = 1.03 // side view
 const MM = { height: 188, width: 185, depth: 83 }
 
-const lineMat = new THREE.MeshBasicMaterial({ color: '#f2efe9', transparent: true, opacity: 0.55, toneMapped: false })
+const lineMat = new THREE.MeshBasicMaterial({ color: '#eef2f7', transparent: true, opacity: 0.55, toneMapped: false })
 
 /** Technical-drawing view: the product square-on with animated dimension lines. */
 export function SpecsScene() {
@@ -75,10 +75,10 @@ export function SpecsScene() {
   const H = TOP - BOTTOM
   return (
     <>
-      <color attach="background" args={['#0b0b0c']} />
-      <Glow color="#ffb454" intensity={0.12} position={[0, 0.2, -5]} scale={13} />
+      <color attach="background" args={['#080b10']} />
+      <Glow color="#9ec5ff" intensity={0.12} position={[0, 0.2, -5]} scale={13} />
       {/* faint blueprint grid behind the product */}
-      <gridHelper args={[14, 28, '#2a2a2e', '#18181b']} rotation-x={Math.PI / 2} position-z={-2.5} />
+      <gridHelper args={[14, 28, '#232c3b', '#141a24']} rotation-x={Math.PI / 2} position-z={-2.5} />
 
       <group ref={product}>
         <SonaOne config={LOOKS.arctic.config} />

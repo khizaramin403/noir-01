@@ -19,10 +19,10 @@ export function AmbientScene() {
   })
   return (
     <>
-      <color attach="background" args={['#0a0a0b']} />
-      <Glow color="#ffb454" intensity={0.14} position={[3, 2, -6]} scale={16} />
-      <Glow color="#5b7bd6" intensity={0.08} position={[-5, -2, -7]} scale={14} />
-      <Sparkles count={90} scale={[14, 9, 6]} size={2} speed={0.15} opacity={0.3} color="#f2efe9" />
+      <color attach="background" args={['#07090d']} />
+      <Glow color="#9ec5ff" intensity={0.14} position={[3, 2, -6]} scale={16} />
+      <Glow color="#4f76c7" intensity={0.09} position={[-5, -2, -7]} scale={14} />
+      <Sparkles count={90} scale={[14, 9, 6]} size={2} speed={0.15} opacity={0.3} color="#eef2f7" />
     </>
   )
 }

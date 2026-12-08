@@ -40,10 +40,10 @@ export function AboutScene() {
 
   return (
     <>
-      <color attach="background" args={['#0a0a0b']} />
-      <Glow color="#ffb454" intensity={0.2} position={[0, 0.3, -6]} scale={16} />
+      <color attach="background" args={['#07090d']} />
+      <Glow color="#9ec5ff" intensity={0.2} position={[0, 0.3, -6]} scale={16} />
       <SonaOne ref={product} config={LOOKS.bone.config} explode={explode} internals shadows={false} />
-      <Sparkles count={70} scale={[10, 6, 4]} size={2.2} speed={0.18} opacity={0.35} color="#ffb454" />
+      <Sparkles count={70} scale={[10, 6, 4]} size={2.2} speed={0.18} opacity={0.35} color="#9ec5ff" />
     </>
   )
 }

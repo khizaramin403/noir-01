@@ -55,8 +55,8 @@ export default function NotFoundScene() {
 
   return (
     <>
-      <color attach="background" args={['#0a0a0b']} />
-      <Glow color="#ffb454" intensity={0.2} position={[0, 0.5, -6]} scale={16} />
+      <color attach="background" args={['#07090d']} />
+      <Glow color="#9ec5ff" intensity={0.2} position={[0, 0.5, -6]} scale={16} />
       <Physics gravity={[0, -12, 0]}>
         {/* floor and invisible walls */}
         <RigidBody type="fixed" colliders={false}>

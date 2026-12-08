@@ -3,7 +3,7 @@ import * as THREE from 'three'
 
 /** Soft radial light behind the product: cheap depth and mood. */
 export function Glow({
-  color = '#ffb454',
+  color = '#9ec5ff',
   intensity = 0.35,
   position = [0, 0.2, -5] as [number, number, number],
   scale = 14,

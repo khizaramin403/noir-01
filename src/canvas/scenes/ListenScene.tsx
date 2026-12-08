@@ -44,9 +44,9 @@ export function ListenScene() {
 
   return (
     <>
-      <color attach="background" args={['#070708']} />
-      <Glow color="#ff9a3c" intensity={0.18} position={[0, 0, -5]} scale={14} />
-      <Glow color="#5b7bd6" intensity={0.1} position={[4, 2, -6]} scale={12} />
+      <color attach="background" args={['#06080c']} />
+      <Glow color="#6cb4ff" intensity={0.18} position={[0, 0, -5]} scale={14} />
+      <Glow color="#4f76c7" intensity={0.1} position={[4, 2, -6]} scale={12} />
       <SonaOne ref={product} config={LOOKS.midnight.config} shadows={false} />
       <group position-z={-0.6}>
         <AudioRing count={tier === 'high' ? 22000 : tier === 'mid' ? 12000 : 6000} driver={driver} />

@@ -59,8 +59,8 @@ export function PreorderScene({ quiet = false }: { quiet?: boolean }) {
 
   return (
     <>
-      <color attach="background" args={['#0a0a0b']} />
-      <Glow color="#ffb454" intensity={quiet ? 0.12 : 0.26} position={[0, 0.3, -5]} scale={13} />
+      <color attach="background" args={['#07090d']} />
+      <Glow color="#9ec5ff" intensity={quiet ? 0.12 : 0.26} position={[0, 0.3, -5]} scale={13} />
       <group scale={quiet ? 0.8 : 0.92}>
         <SonaOne ref={product} config={look} />
         {!quiet && tier !== 'low' && (
@@ -79,13 +79,13 @@ export function PreorderScene({ quiet = false }: { quiet?: boolean }) {
               distortionScale={0.4}
               temporalDistortion={0.08}
               backside={false}
-              color="#fff7ec"
-              background={new THREE.Color('#0a0a0b')}
+              color="#eef5ff"
+              background={new THREE.Color('#07090d')}
             />
           </mesh>
         )}
         {!quiet && celebrate > 0 && (
-          <Sparkles key={celebrate} count={120} scale={[5, 4, 3]} size={4} speed={0.8} color="#ffb454" noise={1.2} />
+          <Sparkles key={celebrate} count={120} scale={[5, 4, 3]} size={4} speed={0.8} color="#9ec5ff" noise={1.2} />
         )}
         <ContactShadows position-y={-1.2} opacity={0.6} scale={7} blur={2.6} far={2} resolution={512} />
       </group>

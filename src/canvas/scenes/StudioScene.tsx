@@ -92,7 +92,7 @@ export function StudioScene() {
     <>
       <color attach="background" args={[hdri.background]} />
       <fog attach="fog" args={[hdri.background, 10, 26]} />
-      <Glow color={env === 'day' ? '#ffffff' : '#ffb454'} intensity={env === 'day' ? 0.15 : 0.16} position={[0, 0.4, -6]} scale={16} />
+      <Glow color={env === 'day' ? '#ffffff' : '#9ec5ff'} intensity={env === 'day' ? 0.15 : 0.16} position={[0, 0.4, -6]} scale={16} />
 
       <group
         onClick={onPick}

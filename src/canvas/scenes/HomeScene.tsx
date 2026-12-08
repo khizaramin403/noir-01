@@ -89,10 +89,10 @@ export function HomeScene() {
 
   return (
     <>
-      <color attach="background" args={['#0a0a0b']} />
-      <fog attach="fog" args={['#0a0a0b', 9, 22]} />
-      <Glow color="#ffb454" intensity={0.22} position={[0, 0.6, -6]} scale={16} />
-      <Glow color="#5b7bd6" intensity={0.12} position={[-6, 2, -8]} scale={14} />
+      <color attach="background" args={['#07090d']} />
+      <fog attach="fog" args={['#07090d', 9, 22]} />
+      <Glow color="#9ec5ff" intensity={0.22} position={[0, 0.6, -6]} scale={16} />
+      <Glow color="#4f76c7" intensity={0.12} position={[-6, 2, -8]} scale={14} />
 
       <SonaOne ref={product} config={LOOKS[look].config} explode={explode} labels />
 
@@ -111,7 +111,7 @@ export function HomeScene() {
           depthScale={1.1}
           minDepthThreshold={0.4}
           maxDepthThreshold={1.4}
-          color="#0d0d0f"
+          color="#0b0f17"
           metalness={0.5}
           mirror={0.6}
         />
