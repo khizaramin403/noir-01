@@ -48,8 +48,8 @@ export function Nav() {
   return (
     <>
       <header ref={header} className="gutter fixed inset-x-0 top-0 z-50 flex h-20 items-center justify-between" style={{ visibility: 'hidden' }}>
-        <TLink to="/" className="display text-[22px] tracking-[-0.04em]" aria-label="SONA home" onNavigate={() => setOpen(false)}>
-          SONA<sup className="ml-0.5 text-[10px] font-medium tracking-normal text-mute">®</sup>
+        <TLink to="/" className="display text-[22px] tracking-[-0.04em]" aria-label="NOIR home" onNavigate={() => setOpen(false)}>
+          NOIR<sup className="ml-0.5 text-[10px] font-medium tracking-normal text-mute">®</sup>
         </TLink>
 
         <nav aria-label="Primary" className="glass absolute left-1/2 hidden -translate-x-1/2 items-center gap-1 rounded-full p-1 lg:flex">
@@ -207,7 +207,7 @@ function MenuOverlay() {
             <TLink to="/credits" onNavigate={() => setOpen(false)} className="hover:text-paper">
               Credits
             </TLink>
-            <span>SONA is a fictional brand</span>
+            <span>NOIR Audio Studio</span>
           </div>
           <div data-fade className="sm:hidden">
             <SoundToggle />

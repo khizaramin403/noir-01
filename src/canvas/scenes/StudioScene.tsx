@@ -75,7 +75,7 @@ export function StudioScene() {
     const url = gl.domElement.toDataURL('image/png')
     const a = document.createElement('a')
     a.href = url
-    a.download = `sona-one-${Date.now()}.png`
+    a.download = `noir-01-${Date.now()}.png`
     a.click()
   }, 2)
 

@@ -20,8 +20,8 @@ export function Preloader() {
 
   useEffect(() => {
     const on = () => setReady(true)
-    window.addEventListener('sona:ready', on)
-    return () => window.removeEventListener('sona:ready', on)
+    window.addEventListener('noir:ready', on)
+    return () => window.removeEventListener('noir:ready', on)
   }, [])
 
   useEffect(() => {
@@ -62,10 +62,10 @@ export function Preloader() {
     >
       <div className="flex items-start justify-between overflow-hidden">
         <span data-pre-fade className="display text-[22px] tracking-[-0.06em]">
-          SONA
+          NOIR
         </span>
         <span data-pre-fade className="eyebrow">
-          Portfolio project · 2026
+          NOIR-01 · 2026
         </span>
       </div>
 

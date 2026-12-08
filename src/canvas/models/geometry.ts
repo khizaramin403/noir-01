@@ -1,7 +1,7 @@
 import * as THREE from 'three'
 
 /**
- * Procedural geometry for SONA One. Everything is authored so that the ear-cup
+ * Procedural geometry for NOIR-01. Everything is authored so that the ear-cup
  * parts revolve around +Y (outward axis); the cup groups rotate that onto ±X.
  * Units: ~1 unit ≈ 11 cm. Whole product ≈ 2.3 units tall.
  */

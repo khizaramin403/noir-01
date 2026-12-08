@@ -99,7 +99,7 @@ export default function Listen() {
           </h1>
 
           <div ref={panel} data-stagger className="mt-8 space-y-6">
-            <p className="lead">Put on your own headphones for this one. Every sound is made live in your browser, then shaped the way SONA One would shape it.</p>
+            <p className="lead">Put on your own headphones for this one. Every sound is made live in your browser, then shaped the way NOIR-01 would shape it.</p>
 
             <div role="radiogroup" aria-label="Where are you?" className="grid grid-cols-4 gap-2">
               {(Object.keys(ENVS) as ListenEnv[]).map((id) => (

@@ -26,19 +26,19 @@ import { BagDrawer } from '../ui/BagDrawer'
 import { articleBySlug } from '../lib/journal'
 
 const SCENES: Record<string, { scene: SceneId; title: string; scroll: boolean }> = {
-  '/': { scene: 'home', title: 'SONA One — Engineered silence', scroll: true },
-  '/studio': { scene: 'studio', title: 'Studio — SONA One', scroll: false },
-  '/story': { scene: 'story', title: 'Story — SONA One', scroll: true },
-  '/lookbook': { scene: 'lookbook', title: 'Lookbook — SONA One', scroll: false },
-  '/preorder': { scene: 'preorder', title: 'Pre-order — SONA One', scroll: true },
-  '/credits': { scene: 'credits', title: 'Credits — SONA One', scroll: true },
-  '/listen': { scene: 'listen', title: 'Listen — SONA One', scroll: true },
-  '/specs': { scene: 'specs', title: 'Tech specs — SONA One', scroll: true },
-  '/shop': { scene: 'shop', title: 'Accessories — SONA', scroll: false },
-  '/journal': { scene: 'ambient', title: 'Journal — SONA', scroll: true },
-  '/support': { scene: 'ambient', title: 'Support — SONA', scroll: true },
-  '/about': { scene: 'about', title: 'About — SONA', scroll: true },
-  '/legal': { scene: 'ambient', title: 'Privacy & terms — SONA', scroll: true },
+  '/': { scene: 'home', title: 'NOIR-01 — Engineered silence', scroll: true },
+  '/studio': { scene: 'studio', title: 'Studio — NOIR-01', scroll: false },
+  '/story': { scene: 'story', title: 'Story — NOIR-01', scroll: true },
+  '/lookbook': { scene: 'lookbook', title: 'Lookbook — NOIR-01', scroll: false },
+  '/preorder': { scene: 'preorder', title: 'Pre-order — NOIR-01', scroll: true },
+  '/credits': { scene: 'credits', title: 'Credits — NOIR-01', scroll: true },
+  '/listen': { scene: 'listen', title: 'Listen — NOIR-01', scroll: true },
+  '/specs': { scene: 'specs', title: 'Tech specs — NOIR-01', scroll: true },
+  '/shop': { scene: 'shop', title: 'Accessories — NOIR', scroll: false },
+  '/journal': { scene: 'ambient', title: 'Journal — NOIR', scroll: true },
+  '/support': { scene: 'ambient', title: 'Support — NOIR', scroll: true },
+  '/about': { scene: 'about', title: 'About — NOIR', scroll: true },
+  '/legal': { scene: 'ambient', title: 'Privacy & terms — NOIR', scroll: true },
 }
 
 function routeEntry(pathname: string) {
@@ -46,9 +46,9 @@ function routeEntry(pathname: string) {
   if (exact) return exact
   if (pathname.startsWith('/journal/')) {
     const article = articleBySlug(pathname.slice('/journal/'.length))
-    if (article) return { scene: 'ambient' as const, title: `${article.title} ${article.accent} — SONA Journal`, scroll: true }
+    if (article) return { scene: 'ambient' as const, title: `${article.title} ${article.accent} — NOIR Journal`, scroll: true }
   }
-  return { scene: 'notfound' as const, title: 'Not found — SONA One', scroll: false }
+  return { scene: 'notfound' as const, title: 'Not found — NOIR-01', scroll: false }
 }
 
 /** Keeps the WebGL scene, document title and scroll engine in step with the route. */

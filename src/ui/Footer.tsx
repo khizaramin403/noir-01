@@ -9,7 +9,7 @@ export function Footer() {
         <div className="marquee-track flex w-max whitespace-nowrap">
           {Array.from({ length: 2 }).map((_, i) => (
             <div key={i} className="flex items-center">
-              {['Engineered silence', 'Hear everything', 'Nothing else', 'SONA One'].map((t) => (
+              {['Engineered silence', 'Hear everything', 'Nothing else', 'NOIR-01'].map((t) => (
                 <span key={t} className="flex items-center">
                   <span className="display px-8 text-[clamp(56px,9vw,150px)]">{t}</span>
                   <span className="serif text-[clamp(56px,9vw,150px)] italic text-accent">✳</span>
@@ -64,7 +64,7 @@ export function Footer() {
       </div>
 
       <div className="gutter flex flex-col justify-between gap-2 border-t border-line py-6 text-[12px] text-mute sm:flex-row">
-        <span>© 2026 SONA is fictional. A portfolio project, so nothing here is for sale.</span>
+        <span>© 2026 NOIR. Concept audio hardware showcase.</span>
         <span>Built with React Three Fiber, GSAP and Lenis · Lighting &amp; textures: Poly Haven (CC0)</span>
       </div>
     </footer>

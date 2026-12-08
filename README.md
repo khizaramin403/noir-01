@@ -1,9 +1,9 @@
-# SONA One — immersive 3D product site
+# NOIR-01 — immersive 3D product site
 
-A launch microsite for a fictional pair of premium headphones, built as a portfolio piece.
-One persistent WebGL canvas, six routes, a scroll-driven cinematic landing page, a real-time configurator, an audio-reactive story page, a live-rendered lookbook and a physics 404.
+An interactive 3D product showcase for **NOIR-01** headphones.
+One persistent WebGL canvas, fourteen routes, a scroll-driven cinematic landing page, a real-time configurator, an audio-reactive story page, a live-rendered lookbook and a physics 404.
 
-![SONA One](public/og.jpg)
+![NOIR-01](public/og.jpg)
 
 ## Run it
 
@@ -79,7 +79,7 @@ scripts/      asset download + WebP conversion, OG image
 
 - HDRIs `studio_small_09`, `wooden_studio_16`, `monochrome_studio_02`, `white_studio_04` and textures `leather_white`, `cotton_jersey` by [Poly Haven](https://polyhaven.com), CC0.
 - Clash Grotesk (display), Boska (serif accents) and Switzer (text) by Indian Type Foundry via [Fontshare](https://www.fontshare.com), free for commercial use under the ITF Free Font License. Self-hosted; re-download with `npm run fonts`.
-- SONA is a fictional brand. Product specifications are invented.
+- NOIR is a concept audio brand. Product specifications are illustrative.
 
 ## Ideas for next steps
 

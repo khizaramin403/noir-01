@@ -52,7 +52,7 @@ export default function Credits() {
           ))}
         </dl>
         <p className="mt-10 text-[13px] text-mute">
-          SONA doesn't exist. It is a fictional brand made for a portfolio, and every product claim and spec here is invented. The work behind the site is real.
+          NOIR is a concept audio brand built as an interactive 3D web showcase. Product specifications and acoustic claims are illustrative.
         </p>
       </section>
       <Footer />

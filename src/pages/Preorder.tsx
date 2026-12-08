@@ -58,7 +58,7 @@ export default function Preorder() {
               You're on the list, <span className="serif italic">{name.trim().split(' ')[0]}.</span>
             </h1>
             <p className="lead mt-4">
-              A small confession: SONA isn't real, and this is a portfolio demo, so no email is coming. If it were, you'd be first in line.
+              A small note: NOIR-01 is a concept showcase demo, so no email is sent and no payment is taken. If it were real, you'd be first in line.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <TLink to="/" className="btn btn-primary">
@@ -155,7 +155,7 @@ export default function Preorder() {
 
                 <div className="rounded-2xl border border-line p-4 text-[13px]">
                   <div className="flex justify-between">
-                    <span>SONA One · {current ? LOOKS[current].label : 'your build'}</span>
+                    <span>NOIR-01 · {current ? LOOKS[current].label : 'your build'}</span>
                     <span className="tabular-nums">${priceOf(config as ProductConfig)}</span>
                   </div>
                   {bag.map((l) => {

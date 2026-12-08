@@ -41,7 +41,7 @@ export default function Studio() {
 
   return (
     <main className="page fixed inset-0 flex flex-col md:flex-row">
-      <h1 className="sr-only">Build your SONA One</h1>
+      <h1 className="sr-only">Build your NOIR-01</h1>
       <div
         ref={stageRef}
         data-lenis-prevent
@@ -159,7 +159,7 @@ function Panel() {
         <div>
           <p className="eyebrow">Studio</p>
           <h2 className="display mt-2 text-[34px] md:text-[40px]">
-            SONA <span className="serif italic">One</span>
+            NOIR<span className="serif italic">-01</span>
           </h2>
         </div>
         <div className="text-right">

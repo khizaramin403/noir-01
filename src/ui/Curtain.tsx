@@ -11,7 +11,7 @@ export function Curtain() {
       <div className="overflow-hidden">
         <div data-curtain-label className="display text-[clamp(48px,9vw,140px)] text-paper" />
       </div>
-      <div className="eyebrow absolute bottom-8 left-0 right-0 text-center">SONA One</div>
+      <div className="eyebrow absolute bottom-8 left-0 right-0 text-center">NOIR-01</div>
     </div>
   )
 }

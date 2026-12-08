@@ -69,7 +69,7 @@ const GROUPS: { title: string; rows: [string, string][] }[] = [
 ]
 
 const BOX: [string, ReactNode][] = [
-  ['SONA One', <path key="a" d="M5 14a7 7 0 0 1 14 0M4 14h3v5H5a1 1 0 0 1-1-1v-4Zm13 0h3v4a1 1 0 0 1-1 1h-2v-5Z" />],
+  ['NOIR-01', <path key="a" d="M5 14a7 7 0 0 1 14 0M4 14h3v5H5a1 1 0 0 1-1-1v-4Zm13 0h3v4a1 1 0 0 1-1 1h-2v-5Z" />],
   ['Travel case', <ellipse key="b" cx="12" cy="12" rx="8.5" ry="5" />],
   ['USB-C cable, 1.5 m', <path key="c" d="M5 7h3v4H5zM16 13h3v4h-3zM6.5 11c0 5 11 1 11 2" />],
   ['A paper quick-start card', <path key="d" d="M7 4h10v16H7zM9.5 8h5M9.5 11h5M9.5 14h3" />],
@@ -86,7 +86,7 @@ export default function Specs() {
       <section className="gutter relative flex h-[100svh] flex-col justify-between pb-10 pt-28">
         <div>
           <p className="eyebrow mb-5">
-            <span className="text-accent">Specs</span> — SONA One
+            <span className="text-accent">Specs</span> — NOIR-01
           </p>
           <h1 ref={heading} className="display max-w-[12ch] text-[clamp(44px,6vw,96px)]">
             Every detail, <span className="serif italic">measured.</span>

@@ -44,8 +44,8 @@ export default function NotFoundScene() {
         b.applyTorqueImpulse({ x: Math.random() - 0.5, y: Math.random() - 0.5, z: Math.random() - 0.5 }, true)
       }
     }
-    window.addEventListener('sona:toss', toss)
-    return () => window.removeEventListener('sona:toss', toss)
+    window.addEventListener('noir:toss', toss)
+    return () => window.removeEventListener('noir:toss', toss)
   }, [camera])
 
   useFrame((state) => {

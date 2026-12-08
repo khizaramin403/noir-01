@@ -29,7 +29,7 @@ export const ROUTES = [
 
 export const MENU = [
   {
-    title: 'SONA One',
+    title: 'NOIR-01',
     links: [
       { to: '/', label: 'Overview' },
       { to: '/story', label: 'Story' },
@@ -47,7 +47,7 @@ export const MENU = [
     ],
   },
   {
-    title: 'SONA',
+    title: 'NOIR',
     links: [
       { to: '/about', label: 'About' },
       { to: '/journal', label: 'Journal' },

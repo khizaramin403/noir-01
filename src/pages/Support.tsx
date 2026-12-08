@@ -6,14 +6,14 @@ import { TLink } from '../ui/TLink'
 type Topic = 'Getting started' | 'Battery & charging' | 'Noise cancelling' | 'Care & repairs' | 'Orders & shipping'
 
 const FAQ: { topic: Topic; q: string; a: string }[] = [
-  { topic: 'Getting started', q: 'How do I pair SONA One for the first time?', a: 'Lift them out of the case and they switch on, ready to pair. Choose SONA One in your phone’s Bluetooth list. To pair another device later, hold the button on the left cup for three seconds until the light pulses white.' },
-  { topic: 'Getting started', q: 'Can they connect to two devices at once?', a: 'Yes. SONA One stays connected to two devices, like your phone and laptop. Sound follows whichever one starts playing.' },
+  { topic: 'Getting started', q: 'How do I pair NOIR-01 for the first time?', a: 'Lift them out of the case and they switch on, ready to pair. Choose NOIR-01 in your phone’s Bluetooth list. To pair another device later, hold the button on the left cup for three seconds until the light pulses white.' },
+  { topic: 'Getting started', q: 'Can they connect to two devices at once?', a: 'Yes. NOIR-01 stays connected to two devices, like your phone and laptop. Sound follows whichever one starts playing.' },
   { topic: 'Getting started', q: 'How do the touch controls work?', a: 'Tap the right cap to play or pause. Swipe up or down to change the volume, forward or back to skip. Hold for your voice assistant.' },
   { topic: 'Battery & charging', q: 'How long does the battery last?', a: 'About 40 hours with noise cancelling on, and 60 hours with it off. That is roughly a working week of commutes and calls.' },
   { topic: 'Battery & charging', q: 'Can I listen while it charges?', a: 'Yes. Over the USB-C cable you can listen, charge and get lossless audio all at once.' },
   { topic: 'Battery & charging', q: 'What happens when the battery wears out?', a: 'For five years we will replace it for you, free. After that it is a small fixed price. The headphones should outlast several batteries.' },
   { topic: 'Noise cancelling', q: 'Why can I still hear voices with noise cancelling on?', a: 'Steady, low sounds like engines are the easiest to cancel. Voices change too quickly, so the cushions do most of that work. You will hear people as a soft murmur rather than words.' },
-  { topic: 'Noise cancelling', q: 'My ears feel pressure with some headphones. Will these?', a: 'We tuned SONA One to stop just short of the point where most people feel that pressure. If you are sensitive to it, lower the strength in the app.' },
+  { topic: 'Noise cancelling', q: 'My ears feel pressure with some headphones. Will these?', a: 'We tuned NOIR-01 to stop just short of the point where most people feel that pressure. If you are sensitive to it, lower the strength in the app.' },
   { topic: 'Noise cancelling', q: 'What does Transparency mode do?', a: 'It plays the room back to you through the outside microphones, so you can talk to someone or hear an announcement without taking them off.' },
   { topic: 'Care & repairs', q: 'How do I clean the cushions?', a: 'Wipe the leather with a soft, slightly damp cloth. The knit canopy cover can go in a washing bag on a cool cycle. Let everything dry before you wear them.' },
   { topic: 'Care & repairs', q: 'How do I replace the cushions?', a: 'Pull the old cushion straight off; it is held by magnets. Line up the new one and let it click into place. Send the old pair back and we will recycle the foam.' },
@@ -143,7 +143,7 @@ function Accordion({ q, a, topic }: { q: string; a: string; topic: string }) {
 function QuickStart() {
   const steps = [
     ['Wake', 'Lift them out of the case. They switch on by themselves.'],
-    ['Pair', 'Choose SONA One in your Bluetooth list.'],
+    ['Pair', 'Choose NOIR-01 in your Bluetooth list.'],
     ['Wear', 'Put them on. Noise cancelling starts by itself.'],
   ]
   return (

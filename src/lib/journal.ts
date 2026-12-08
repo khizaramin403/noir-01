@@ -1,4 +1,4 @@
-/** Journal articles. Written in the SONA voice: short sentences, concrete detail, no hype. */
+/** Journal articles. Written in the NOIR voice: short sentences, concrete detail, no hype. */
 
 export type Block =
   | { type: 'p'; text: string }
@@ -30,7 +30,7 @@ export const ARTICLES: Article[] = [
     read: '4 min read',
     tint: '#2a2118',
     body: [
-      { type: 'p', text: 'Every SONA One cap begins as a block of aluminium about the size of a matchbox. It weighs 61 grams. By the time it leaves the mill it weighs nine.' },
+      { type: 'p', text: 'Every NOIR-01 cap begins as a block of aluminium about the size of a matchbox. It weighs 61 grams. By the time it leaves the mill it weighs nine.' },
       { type: 'p', text: 'We could have cast it. Casting is faster and cheaper, and most people would never know. But a cast part has tiny pockets of air inside it, and those pockets ring when sound hits them. You hear it as a faint brightness on cymbals. Once you notice it, you keep noticing it.' },
       { type: 'h', text: 'Cutting away the noise' },
       { type: 'p', text: 'A milled part is dense all the way through. The cap sits right behind the driver, so it matters more than almost any other surface. Seven hours on a five-axis mill takes it down to a wall 0.8 millimetres thin, which is about the thickness of a credit card.' },
@@ -52,7 +52,7 @@ export const ARTICLES: Article[] = [
     tint: '#141b26',
     body: [
       { type: 'p', text: 'Sound is air moving back and forth. A plane engine pushes the air in a slow, heavy rhythm. If you could push back at exactly the same moment, with exactly the same force, the air would barely move at all. That is the whole trick.' },
-      { type: 'p', text: 'The hard part is exactly. Push a fraction too late and you add noise instead of removing it. So SONA One listens constantly, with six microphones facing the world and two facing your ear.' },
+      { type: 'p', text: 'The hard part is exactly. Push a fraction too late and you add noise instead of removing it. So NOIR-01 listens constantly, with six microphones facing the world and two facing your ear.' },
       { type: 'h', text: 'Outside and inside' },
       { type: 'p', text: 'The outside microphones hear the noise before it reaches you. The inside ones hear what actually made it through the cushion, which changes with your hair, your glasses and how the headphones sit today. The chip compares the two and corrects itself many thousands of times a second.' },
       { type: 'figure', number: '−38 dB', caption: 'Reduction of a steady 200 Hz drone, the pitch of most aircraft cabins.' },

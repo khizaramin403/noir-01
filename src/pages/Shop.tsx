@@ -64,7 +64,7 @@ export default function Shop() {
           <h1 ref={heading} className="display mt-4 text-[clamp(40px,4vw,64px)]">
             The small <span className="serif italic">things.</span>
           </h1>
-          <p className="lead mt-3">Made in the same materials, by the same people. Everything here fits every SONA One.</p>
+          <p className="lead mt-3">Made in the same materials, by the same people. Everything here fits every NOIR-01.</p>
         </header>
 
         <div
@@ -75,13 +75,13 @@ export default function Shop() {
           <TLink
             to="/studio"
             data-card
-            data-id="sona"
+            data-id="noir"
             className="glass flex w-[82vw] shrink-0 snap-center flex-col justify-between rounded-3xl p-5 sm:w-[360px] lg:w-auto"
           >
             <div>
               <p className="eyebrow text-accent">The headphones</p>
               <p className="display mt-2 text-[26px]">
-                SONA <span className="serif italic">One</span>
+                NOIR<span className="serif italic">-01</span>
               </p>
               <p className="mt-1 text-[14px] text-paper/70">Eight colourways, or build your own in the Studio.</p>
             </div>

@@ -10,7 +10,7 @@ export default function NotFound() {
       className="page gutter fixed inset-0 flex flex-col justify-between pb-10 pt-28"
       onClick={(e) => {
         if ((e.target as HTMLElement).closest('a')) return
-        window.dispatchEvent(new Event('sona:toss'))
+        window.dispatchEvent(new Event('noir:toss'))
         audio.blip(220)
       }}
       onPointerEnter={() => setCursor('Toss')}

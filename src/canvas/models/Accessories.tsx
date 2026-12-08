@@ -125,7 +125,7 @@ function Cable({ hex }: { hex: string }) {
   )
 }
 
-/** Milled stand with SONA One resting on it. */
+/** Milled stand with NOIR-01 resting on it. */
 function Stand({ hex }: { hex: string }) {
   const alu = useSurface('metal', hex)
   const pad = useSurface('leather', '#141416', [6, 1])

@@ -59,7 +59,7 @@ function SceneSwitch() {
 /** Mounted once the first Suspense boundary resolves: all critical assets are on the GPU. */
 function Ready() {
   useEffect(() => {
-    window.dispatchEvent(new Event('sona:ready'))
+    window.dispatchEvent(new Event('noir:ready'))
     // Warm the other HDRIs once the landing page is live.
     const id = window.setTimeout(() => {
       for (const env of Object.values(HDRIS)) useEnvironment.preload({ files: env.file })

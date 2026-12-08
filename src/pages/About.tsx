@@ -22,7 +22,7 @@ const TIMELINE = [
   ['2023', 'Otto arrives: a silicone test head who has since worn every pair we have made, for about 9,000 hours.'],
   ['2024', 'Our own noise-cancelling tuning, built around comfort instead of the biggest number.'],
   ['2025', 'Tooling for the milled cap, and a tannery in Porto that could hold our leather coating even.'],
-  ['2026', 'SONA One is announced. Pre-orders open.'],
+  ['2026', 'NOIR-01 is announced. Pre-orders open.'],
   ['2027', 'The first pairs leave the studio.'],
 ]
 
@@ -35,13 +35,13 @@ export default function About() {
       <section className="gutter flex min-h-[100svh] items-end pb-20 pt-36">
         <div className="max-w-[640px]">
           <p className="eyebrow mb-5">
-            <span className="text-accent">About</span> — SONA
+            <span className="text-accent">About</span> — NOIR
           </p>
           <h1 ref={heading} className="display text-[clamp(56px,8vw,140px)]">
             We make <span className="serif italic">one thing.</span>
           </h1>
           <p ref={lead} className="lead mt-6 max-w-[40ch]">
-            SONA is a small studio in Lisbon. For five years we have been making a single pair of headphones, and taking our time about it.
+            NOIR is a small studio in Lisbon. For five years we have been making a single pair of headphones, and taking our time about it.
           </p>
         </div>
       </section>

@@ -60,7 +60,7 @@ export const useCart = create<CartState>()(
       remove: (key) => set((s) => ({ lines: s.lines.filter((l) => l.key !== key) })),
       clear: () => set({ lines: [] }),
     }),
-    { name: 'sona-bag', storage: createJSONStorage(() => safeStorage) },
+    { name: 'noir-bag', storage: createJSONStorage(() => safeStorage) },
   ),
 )
 
